@@ -87,10 +87,10 @@ portfolio/
 
 ```bash
 # Clone the repository
-git clone https://github.com/<your-username>/<your-repository>.git
+git clone https://github.com/anselm-tech/anselmdev.git
 
 # Open the project folder
-cd <your-repository>
+cd anselmdev
 ```
 
 Then open `index.html` in your browser. No installation is required. An internet connection is needed to load the icon libraries.
@@ -101,7 +101,7 @@ Then open `index.html` in your browser. No installation is required. An internet
 2. Open **Settings → Pages**.
 3. Under **Build and deployment**, choose **Deploy from a branch**.
 4. Select the `main` branch and the `/ (root)` folder, then save.
-5. Your site will be available at `https://<your-username>.github.io/<your-repository>/`.
+5. Your site will be available at `https://anselm-tech.github.io/anselmdev/.
 
 ## Contact
 
